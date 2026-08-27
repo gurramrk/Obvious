@@ -1,0 +1,22 @@
+# Repository policy for Obvious agents — gurramrk/Obvious
+# Auto-generated during onboarding on 2026-08-27.
+#
+# The repository was empty at onboarding time (no branches, no files), so
+# these are defaults: `main` was bootstrapped as the default branch during
+# setup, and all merge methods are enabled on GitHub (squash chosen as the
+# default). Adjust as the project takes shape.
+
+repo: gurramrk/Obvious
+
+# Branch that agent PRs target by default.
+defaultBranch: main
+
+# Merge method for agent-opened PRs: merge | squash | rebase.
+mergeMethod: squash
+
+# Mirror of the GitHub "delete branch on merge" setting.
+deleteBranchOnMerge: false
+
+# When true, a human must click merge on agent-opened PRs; the platform will
+# not auto-merge them.
+requireHumanMerge: true
